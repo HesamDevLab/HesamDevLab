@@ -5,7 +5,7 @@
     if (el && value !== undefined && value !== null && value !== "") el.textContent = value;
   };
 
-  set("ticketDate", c.eventDate || "چهارشنبه ۲۵ آذر");
+  set("ticketDate", c.eventDate || " پنجشنبه ۲۶آذر");
   set("guestName", c.guestName || "آقای قیاسی");
   set("ticketCount", c.guestCount || "۴ نفر");
   set("ticketCode", c.bookingCode || "MST-001");
