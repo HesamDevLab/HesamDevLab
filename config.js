@@ -1,6 +1,6 @@
 /* تنظیمات قابل تغییر نمونه کارت و مراسم */
 window.MUSTANG = {
-  eventDate: "چهارشنبه ۲۵ آذر",
+  eventDate: "پنجشنبه ۲۶ آذر",
   eventTime: "۲۱:۰۰ تا ۲۳:۰۰",
   guestName: "آقای قیاسی",
   guestCount: "۴ نفر",
